@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="sidebar">
+      <h3>Menu</h3>
+
+      <a href="#">Dashboard</a>
+      <a href="#" id="menuProfile">Profil</a>
+      <a href="#" id="menuAbsen">Absen</a>
+    </div>
+
+    <div class="main">
+      <div class="header">
+        <div id="greeting"></div>
+        <h2 class="title">Dashboard</h2>
+      </div>
+
+      <!-- BAGIAN 1 PROFIL -->
+
+      <div class="card">
+        <h3>
+          Profil User
+          <button class="top-right" id="editBtn">Edit</button>
+        </h3>
+
+        <div id="profileView">
+          <p>Nama: <span id="nama"></span></p>
+          <p>Tgl Lahir: <span id="tgl"></span></p>
+
+          <img id="foto" width="120" />
+        </div>
+
+        <div id="profileEdit" style="display: none">
+          <input id="editNama" placeholder="Nama" /><br /><br />
+          <input id="editTgl" type="date" /><br /><br />
+          <input id="editFoto" placeholder="URL Foto" /><br /><br />
+
+          <button id="saveProfile">Simpan</button>
+        </div>
+      </div>
+
+      <!-- BAGIAN 2 ABSEN -->
+
+      <div class="card">
+        <h3>Absen</h3>
+
+        <button id="btnAbsen">Absen Sekarang</button>
+
+        <br /><br />
+
+        <h4>Tools</h4>
+
+        <button
+          onclick="window.open('https://suratpenawaranharga.netlify.app/')"
+        >
+          SPH
+        </button>
+        <button onclick="window.open('https://fakturpenjualan.netlify.app/')">
+          FAKTUR
+        </button>
+        <button onclick="window.open('https://fakturpenjualan.netlify.app/')">
+          KWITANSI
+        </button>
+        <button onclick="window.open('https://fakturpenjualan.netlify.app/')">
+          TANDA TERIMA BARANG
+        </button>
+        <button onclick="window.open('https://fakturpenjualan.netlify.app/')">
+          BARANG MASUK
+        </button>
+        <button onclick="window.open('https://fakturpenjualan.netlify.app/')">
+          BARANG KELUAR
+        </button>
+      </div>
+
+      <!-- BAGIAN 3 -->
+
+      <div class="card">
+        <h3>Area Fitur Berikutnya</h3>
+
+        <p>Masih kosong...</p>
+      </div>
+    </div>
+
+    <script type="module" src="js/dashboard.js"></script>
+    <script type="module" src="js/profile.js"></script>
+    <script type="module" src="js/absen.js"></script>
+  </body>
+</html>
